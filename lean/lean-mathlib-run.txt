@@ -1,0 +1,4 @@
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'Genesis.triangularWordIndependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Genesis.triangularWordFinrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Genesis.threeTerminalFinrank' depends on axioms: [propext, Classical.choice, Quot.sound]

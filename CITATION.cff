@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact using the metadata below."
+title: "Terminal Geometry and Sharp Minimal Self-Adjoint Word Realizations"
+authors:
+  - name: "The Blank Beyond"
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/TheBlankBeyond/terminal-geometry"
+preferred-citation:
+  type: report
+  title: "Terminal Geometry and Sharp Minimal Self-Adjoint Word Realizations"
+  authors:
+    - name: "The Blank Beyond"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/TheBlankBeyond/terminal-geometry/releases/tag/v1.0.0"
+keywords:
+  - self-adjoint operators
+  - realization theory
+  - Gram matrices
+  - formal verification
+  - Lean

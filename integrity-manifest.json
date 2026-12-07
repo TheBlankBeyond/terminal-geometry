@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "creator": "The Blank Beyond",
+  "lean": "4.19.0",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "numbered_theorems_formalized": 9,
+  "manuscript_pages": 9,
+  "files": {
+    ".gitattributes": {
+      "bytes": 75,
+      "sha256": "7493e637bb63ee76875957c52bfbd70600b8c7e578b1bb786dd77f935e291175"
+    },
+    ".gitignore": {
+      "bytes": 82,
+      "sha256": "8f1e5580855cc5a36703cacb25c19303a45ffeae04f5c5705f463237cbe4e2e0"
+    },
+    "CITATION.cff": {
+      "bytes": 687,
+      "sha256": "e90d9381b326ee011577f755109316aa73f96f0ea3ca3b87238e023acd8a55b7"
+    },
+    "LICENSE": {
+      "bytes": 1073,
+      "sha256": "03f91ac1c1ba3958759ce382bf40e8d1ccdf5918aa3d038873e78083c5ab5576"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    "LICENSES/README.md": {
+      "bytes": 455,
+      "sha256": "fdaca69e9c07eb5f6c13109e3574a011cc12f4823ab014435f2f20e5ebc48c19"
+    },
+    "README.md": {
+      "bytes": 3048,
+      "sha256": "430ae13198d6bf9dfef45f9324135b3e749d68ed58a2ebee611a93efcea0f0c6"
+    },
+    "lean/AbsoluteAttainment.lean": {
+      "bytes": 33782,
+      "sha256": "9b168298300c8c328a4ef5d17ca99a667482bb893c059af0d68a753730fa603a"
+    },
+    "lean/AbsoluteEarlyGrades.lean": {
+      "bytes": 18283,
+      "sha256": "82330775a5b6335ad2753cc3a4304de082de7c761e334e1c028299d9d632e222"
+    },
+    "lean/AbsoluteGramMinimum.lean": {
+      "bytes": 4237,
+      "sha256": "24d8d82a3846001ca94a899c0915213ffb8282bf3e8aa364b1950999efe9d37b"
+    },
+    "lean/AbsoluteLowerBound.lean": {
+      "bytes": 12246,
+      "sha256": "4aa8195e12399ee1f49e4a95b8587bf321f955d576b1b97acc76d017b7958313"
+    },
+    "lean/AbsoluteRows.lean": {
+      "bytes": 8717,
+      "sha256": "3724d1aeaedf26c6d066309b533165027de302f4cfd61067e96456394743e904"
+    },
+    "lean/AbsoluteSeveralColoops.lean": {
+      "bytes": 12789,
+      "sha256": "cc7e14bb77c466b374028fe3d0d5b5eda8b584b3457069c50c0302a6c0b1e9e5"
+    },
+    "lean/AbsoluteThreeLabels.lean": {
+      "bytes": 13304,
+      "sha256": "9c0a329c65845d04f385b574db332c4a87537c5602d7266ae91b40dccdcf6b88"
+    },
+    "lean/AbsoluteTwoColoops.lean": {
+      "bytes": 23114,
+      "sha256": "680ec201bd4bcac073fc989ea9ffda0e3de17774bb209bede8071e772e565215"
+    },
+    "lean/AbsoluteUpper.lean": {
+      "bytes": 4514,
+      "sha256": "f3e0b17f33c3dad45c75cee98157004706088d9d4a4726c0b3e246d8a4056952"
+    },
+    "lean/AttainmentCarrier.lean": {
+      "bytes": 6486,
+      "sha256": "9e58d79d083a6875b7d58916055f51509be0d9c68c2802a13b59a2faaccfca63"
+    },
+    "lean/AttainmentTerminal.lean": {
+      "bytes": 5408,
+      "sha256": "25bbd20bbb619857629d09613aef27867881290776db992e62cd0ca801d060a9"
+    },
+    "lean/AttainmentWords.lean": {
+      "bytes": 10195,
+      "sha256": "dc29a5e6c98ccb75ab4ced1a92511fbe6d4a6a0114400bf6f561e5b4df4f5a92"
+    },
+    "lean/DifferenceEarlyGrades.lean": {
+      "bytes": 15334,
+      "sha256": "18c0c823053b0d166f1f3776dab3acd18ecbdbfb0be1413aca4dc7901dba603a"
+    },
+    "lean/DifferenceLowerBound.lean": {
+      "bytes": 8219,
+      "sha256": "20938d730f3b94c4650e809fd935797497f79cd3658d3e74ebd54e06c8f7ec42"
+    },
+    "lean/DifferenceTests.lean": {
+      "bytes": 16329,
+      "sha256": "992cb656c93947868b586cce70f0f8a520d3a9f4a2e7464068088d10f4318cf5"
+    },
+    "lean/ExactLogRigidity.lean": {
+      "bytes": 20515,
+      "sha256": "db8be72f9a604412de8192dbd78a6da693f40ca3f163df8f5f0c91371bf5d55b"
+    },
+    "lean/FiniteGrade.lean": {
+      "bytes": 3204,
+      "sha256": "e021506870a556f324f606248ce4854897ba9e5a9e96bc6edf83447fa2de8e5e"
+    },
+    "lean/FinitePenultimate.lean": {
+      "bytes": 5285,
+      "sha256": "997d68de184292f449402363ad78ea1907bcfcbafab8b962dcabc89efb341f7b"
+    },
+    "lean/FourLabel.lean": {
+      "bytes": 20257,
+      "sha256": "4840c21485b9ef401453ae2b149efdca06928c858a1feaf20b60f85d23ac835e"
+    },
+    "lean/FullPasses.lean": {
+      "bytes": 2965,
+      "sha256": "692fdfa71bd62bfd7f14cfda0f844e39677f4624edbefb1514e1a82b52c39b9c"
+    },
+    "lean/Grades.lean": {
+      "bytes": 2773,
+      "sha256": "c9c3a5bccf016435a6c46848e50e443796eedde4a2572ee769b457a6d7cfb299"
+    },
+    "lean/Omission.lean": {
+      "bytes": 9348,
+      "sha256": "aa63f5e2e3838faa0f2d093b6b4c8f8092112fdb8881b1a3796fedb0bc83cf60"
+    },
+    "lean/OmissionProjection.lean": {
+      "bytes": 9808,
+      "sha256": "a5699669c7bca4e199fb50e170c0c33d47f33c47c97ac915c61b9692049c285f"
+    },
+    "lean/OperatorCurvature.lean": {
+      "bytes": 10936,
+      "sha256": "e4f59b2e38b53008d461f61f7c35eb1c0f83a8a4b349d19d519ff325ede70001"
+    },
+    "lean/PenultimateCoordinates.lean": {
+      "bytes": 4653,
+      "sha256": "3e9fa3c3cd47ee594ad4f504985f93a2664fbd4aa01d820ccb33afab532a2bde"
+    },
+    "lean/PenultimateLayer.lean": {
+      "bytes": 8258,
+      "sha256": "65829269e6f1346f2c3e4c0b0795f93ed2f81138342b61daf5b9210a451fd95d"
+    },
+    "lean/PenultimateRationalRank.lean": {
+      "bytes": 17655,
+      "sha256": "d7932cac9455d06f2bdc59bce22eb7f1149f826e6b90f5cf9c8f29555ff07dd3"
+    },
+    "lean/PolynomialWords.lean": {
+      "bytes": 8171,
+      "sha256": "ba586f0d1842a3f37c1727a69b919b2b4d671ed6382837d1e475ce15b907ae27"
+    },
+    "lean/PrescribedDifferences.lean": {
+      "bytes": 9367,
+      "sha256": "9f66c1f3b8eda456009ff31fcc57fa4b4f56c4877f2fbe0cbe18d3fc0199b43c"
+    },
+    "lean/RankHierarchy.lean": {
+      "bytes": 13939,
+      "sha256": "ace31d0fd4d3719b24861973dc1fdda5e702375723f33366cad0dd4d28e4ab8a"
+    },
+    "lean/RationalTangent.lean": {
+      "bytes": 6760,
+      "sha256": "777c311cb36c053be4e90a53594844933c23550dcf9f2b446bd52e7f63a19774"
+    },
+    "lean/TerminalGram.lean": {
+      "bytes": 7831,
+      "sha256": "e80b223955dd37088cbce887c11374c028f02115a4a05f14268341070409503e"
+    },
+    "lean/TriangularCertificates.lean": {
+      "bytes": 2867,
+      "sha256": "bbf53ec6102b3162317ffc224ae11cdfe99dd9262a9851671e5fc06284b27989"
+    },
+    "lean/Words.lean": {
+      "bytes": 22294,
+      "sha256": "546fd9158370aa5a413fb88fdcb8b73c30976f2adf4a4665adfb6a865b5b1686"
+    },
+    "lean/ZeroRankAttainment.lean": {
+      "bytes": 16948,
+      "sha256": "edb44d0493688556707a9b219072fa0024e159c0d1581531a115114f6aa64cfc"
+    },
+    "lean/ZeroRankBlocks.lean": {
+      "bytes": 13595,
+      "sha256": "7202a79294e397ca16a26c43865841ee75add370caeeec1ae7b720cbe9106774"
+    },
+    "lean/ZeroRankLower.lean": {
+      "bytes": 10169,
+      "sha256": "0bbb706040cc581971e3c6c7ae1419f7b8c21b96f2fab6de8f439ab96f0546c7"
+    },
+    "lean/ZeroRankMiddle.lean": {
+      "bytes": 20652,
+      "sha256": "a33ff1ae980ca465e59a91fece7715a4129c93d8fd6515ec59c18d99dcfcd116"
+    },
+    "lean/ZeroRankMinimum.lean": {
+      "bytes": 1835,
+      "sha256": "a31ceaf2c498f594a0c20e42c410774719ae07286d9ccc4acc08bd19ff66d635"
+    },
+    "lean/lake-manifest.json": {
+      "bytes": 3534,
+      "sha256": "839bb484968ac489f955838611bc6fca66ba3a3074c88a1675604b1ff2e66a35"
+    },
+    "lean/lakefile.toml": {
+      "bytes": 2545,
+      "sha256": "238bd498280ce43d14d7a904dcc75cf2996eaf85863536008a3511e84cb23459"
+    },
+    "lean/lean-mathlib-run.txt": {
+      "bytes": 318,
+      "sha256": "3f5a874e172bc1e47ca445c77ba648a56fff7e422d891295900510cd90273f9c"
+    },
+    "lean/lean-run.txt": {
+      "bytes": 521,
+      "sha256": "4109fecf9f096aff82b9d0dc25f0c88af32a021c55552ea67edfc55a5320448b"
+    },
+    "lean/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    },
+    "manuscript/manuscript.pdf": {
+      "bytes": 270838,
+      "sha256": "33b2a8eae8beddc90c56a35b75c72c098daa97fbb7faa9a532f9d0f84135bc02"
+    },
+    "manuscript/manuscript.tex": {
+      "bytes": 31871,
+      "sha256": "41ee703e1f28162dafe94a142c93f16bdaf3c1aad22dfaebcc463a054f530827"
+    },
+    "manuscript/references.bib": {
+      "bytes": 5207,
+      "sha256": "2c91b9e3eb4e942285a92abdf6ff96ab6a3446d637ad57e362bf719cbbbdf0e7"
+    },
+    "mathematics/LEAN_CORRESPONDENCE.md": {
+      "bytes": 2163,
+      "sha256": "4cd04f82ab1fb106decb8577c488762a56b550d0039adff23181ab49fa2052b1"
+    },
+    "mathematics/theorem_inventory.json": {
+      "bytes": 9732,
+      "sha256": "e645f8c7c15e0c5f2906cb6c9f3362be59b17c2da4c2d2599d2a6ed502b8b354"
+    },
+    "scripts/audit-formalization.sh": {
+      "bytes": 1101,
+      "sha256": "a10990af85c6e61dc30364ec33ecedc9e3c078d05cbc75d5e3bd5cc5344fb87e"
+    },
+    "scripts/build-lean.sh": {
+      "bytes": 1023,
+      "sha256": "3be5bf202a80666f8ef0cc34040ad87b5bfd19778a25ed64512535a8685ee621"
+    },
+    "scripts/build-manuscript.sh": {
+      "bytes": 294,
+      "sha256": "76de25b691cb949d12331c3fe011fd4a0e1afea7d26493ddfbb9f42f4d4b6320"
+    },
+    "scripts/check-axioms.py": {
+      "bytes": 9964,
+      "sha256": "c0b4b70f87c8ff88d7e471dd43f44ace4fc46ee1b3b0e061c1fa4a6ba1f462fe"
+    },
+    "scripts/setup-cloud.sh": {
+      "bytes": 1255,
+      "sha256": "f483ce0724fb86c4e3fc7dcdee0b4ea37962a6ea649503ca78fef7c10800945f"
+    },
+    "verification/REPRODUCTION.md": {
+      "bytes": 4184,
+      "sha256": "65228ccda89b7cf790882d6f90f2cade20a2d603b8aacaf00547e73739b6d261"
+    },
+    "verification/reproduction/README.md": {
+      "bytes": 427,
+      "sha256": "85d7e12ab0c86cbf83334c20b5792dc7b3046c85603e7d60dec5a3734c3e76ba"
+    },
+    "verification/reproduction/check_fixtures.py": {
+      "bytes": 14147,
+      "sha256": "fe0b0024ba7c975f0ef87222e47e2182a4108f2b42a67af22cec5998a6e9c063"
+    },
+    "verification/reproduction/expected-results.json": {
+      "bytes": 53107,
+      "sha256": "abf63dac79e31af93c1532b22312e483f134bc119a013f92e4ee0d4773f55093"
+    },
+    "verification/reproduction/punctured_cube.py": {
+      "bytes": 3427,
+      "sha256": "f74f080a9534cad73ff7386f1d5e64f252d2e01054bd6ea99f5aecc596d97c15"
+    }
+  }
+}

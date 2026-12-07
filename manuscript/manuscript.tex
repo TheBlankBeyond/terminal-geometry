@@ -1,0 +1,191 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={The Blank Beyond},pdftitle={Terminal Geometry and Sharp Minimal Self-Adjoint Word Realizations}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\nc}{\setminus}
+\title{Terminal Geometry and Sharp Minimal Self-Adjoint Word Realizations}
+\author{The Blank Beyond}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study coherent scalar word observations of a unit vector under \(m\geq3\) finite-dimensional self-adjoint operators. We require invariance under inventory-preserving reordering on every proper subalphabet and a first scalar order contrast at length \(2m\). For prescribed positive-rank terminal Gram data, the exact minimum reachable dimension is \(2^m-2^z+r\), where \(r\) is the dimension of the terminal difference space and \(z\) counts the terminal vectors equal to the orthogonal projection of the origin onto their affine hull. Earlier numerical observations are free subject to the invariance conditions. The lower bound combines word-vector separation with an intermediate-layer estimate from a polynomial differential identity. A punctured-cube construction attains the bound. We derive the corresponding difference-Gram and rank-only minima, prove a separate rank-zero theorem, and give an exact finite observation certificate for seventeen dimensions at four labels. The results use real symmetric operators or Hermitian operators with full complex readings.
+\end{abstract}
+
+\section{Introduction}
+A single probe vector may have scalar observations that depend only on the multiplicities of applied operators even when the operators fail to commute on its reachable space. Restricting that invariance to proper subalphabets makes it possible to ask how much reachable dimension is required for a genuinely all-label order contrast. At the first even horizon considered here, the vectors obtained by using each label once encode additional structure. Their absolute positions can change the optimal dimension even with all vector differences fixed.
+
+Our main result solves the minimum-dimension problem when the Gram matrix of those terminal vectors is prescribed. It also gives operators attaining the bound for every positive semidefinite matrix of positive difference rank. The intermediate-layer inequality is an independent statement about the word-length filtration. The rank-zero case uses a different contrast and requires a separate argument. The four-label finite theorem isolates assumptions that can be checked through degree eight.
+
+\paragraph{Related work.}
+Realization theory recovers dimension from a supplied Hankel series or from finite-rank extensions. Truncated and flat-extension theorems give ways to build representations when the requisite moment matrix or a flat extension is available \cite{petreczky2011partial,helton2012convex,mourrain2016flat}. Here only a terminal Gram is fixed. Scalar order relations in proper probe-cyclic subspaces constrain the unspecified moment entries. In particular these relations cannot be imposed as two-sided global commutator identities: such a quotient would force commutation also on contexts that detect the terminal differences. For fixed positive moment data, a generalized Schur complement can account for additional Gram directions \cite{albert1969conditions}. In the present inverse, the earlier Gram is itself variable. Positive odd-degree compression preserves readings through the odd cutoff and may change the next even terminal block. Flat extension also requires full compatible truncated input and an appropriate rank-preserving extension. A cyclic relation at the probe can instead be expressed in the free left-module framework \cite{helton2014variety}; that framework does not compute the dimension minimum here. The sector-wise interpretation is related to state-dependent joint determinateness \cite{ozawa2017quantum}. The positive-rank count \(2^m-2^{m-r}\) agrees with the \(r\)-th generalized Hamming weight of the binary simplex code \cite{wei1991generalized,jurrius2012weight}. We use a word-vector separation argument to force that count, and additional directions arise in the filtration. The logarithmic differential step of our intermediate-layer proof uses classical facts about exact differentials and divisorial poles \cite{hrushovski2003model,feng2022differential,rosenlicht1976liouville,stacksnormal,stacksproper}. For the exact logarithmic rigidity implication, Rosenlicht's Proposition 4 applies to the function field of the fiber after collecting constant coefficients in a rational basis. The operator-specific step is the curvature identity connecting the word filtration to that implication.
+
+\section{Observation model and separation}
+Let \(I=\{1,\dots,m\}\), \(\FF=\mathbb R\) or \(\mathbb C\), and \(A_i\) be self-adjoint on a finite-dimensional inner-product space over \(\FF\). Fix a unit vector \(u\). For a chronological word \(w=i_1\cdots i_s\) put \(A_w=A_{i_s}\cdots A_{i_1}\), \(v_w=A_wu\), and \(M(w)=\ip{u}{v_w}\). The inner product is linear in the second variable. The inventory is the multiplicity of each label, and a proper word omits a label. We retain full complex observations. Write \(H_s=\operatorname{span}\{v_w:|w|\leq s\}\) and \(\HH=\bigcup_s H_s\). Restricting all operators to this invariant subspace preserves the readings. Dimensions and ranks are over \(\FF\).
+
+Unless a finite version is stated, we impose proper same-inventory scalar equality at every length, same-inventory scalar equality through \(2m-1\), and a genuine contrast between two readings at length \(2m\). Indeed
+\(\ip{v_a}{v_b}=M(b\,\operatorname{rev}a)\).
+The terminal \(t_i\) is the full-pass vector with final label \(i\). Put \(E=\operatorname{span}\{t_i-t_j\}\), \(r=\dim E\), \(f_i=P_Et_i\), and \(h=t_i-f_i\), independent of \(i\). The affine hull is over \(\FF\), equals \(h+E\), and has foot \(h\). Let \(z=\#\{i:f_i=0\}\); equivalently these indices satisfy \(T_{ij}=T_{ii}\) for all \(j\) in the absolute Gram \(T=(\ip{t_i}{t_j})\), since \(t_i\) is then perpendicular to the span of \(t_j-t_i\). We also use \(L\), the maximum multiplicity of an identical terminal vector. Relative data are the Gram of \(t_i-t_m\), \(i<m\).
+
+\begin{lemma}[Word and grade tests]\label{W}
+Proper word vectors agree by inventory. In a proper alphabet the corresponding operators commute on the probe-cyclic space of that alphabet. Also \(E\perp H_{m-1}\). For \(t_i\ne t_j\), any squarefree subset \(S\subset I\nc\{i,j\}\) can be separated from all other inventories of degree \(|S|\) and all of \(H_{|S|-1}\) by a linear functional.
+\end{lemma}
+\begin{proof}
+The squared norm of the difference of matched proper words is a signed sum of four matched proper readings and vanishes. Applying this to words beginning with any cyclic context gives commutation there. It gives well-defined terminal vectors by permuting the proper prefix. Pairing terminal differences with words of length at most \(m-1\) uses comparisons through \(2m-1\).
+
+Let \(F=I\nc\{i,j\}\) and \(C=A_iA_j-A_jA_i\). Then \(Cv_F=t_i-t_j\), where \(v_S\) denotes the squarefree word vector on a proper subset \(S\). For any context omitting a label of \(F\), \(C\) kills its word vector by proper commutation. Apply \(C\) after appending the labels of \(F\nc S\), and pair against \(t_i-t_j\). The test is nonzero on \(v_S\) and kills every other degree-\(|S|\) inventory and every lower degree, since they omit a label of \(S\). For \(S=\varnothing\) use \(H_{-1}=0\). This proves independence modulo the preceding grade wherever such tests exist.
+\end{proof}
+
+\begin{lemma}[Omission and repeated values]\label{O}
+Let \(Q_k\) be the proper cyclic space omitting \(k\), \(E_{-k}=\operatorname{span}\{t_i-t_j:i,j\ne k\}\), and \(M_k=E\cap E_{-k}^{\perp}\). Then \(P_EQ_k\subset M_k\). An affine coloop is a label \(k\) for which \(E_{-k}\ne E\); its \(M_k\) is a line and its terminal value is a singleton. If there are \(c\) coloops and at least one noncoloop, the coloop lines are independent and \(c\le r\). If all labels are coloops, the terminals are affinely independent. In either case a word missing two labels has zero \(E\)-projection. If \(E_0\) is the span of differences of distinct repeated terminal values, then \(E_0\perp Q_k\) for every \(k\).
+\end{lemma}
+\begin{proof}
+For \(i,j\ne k\), the commutator yielding \(t_i-t_j\) kills \(Q_k\) and is skew-adjoint, so its range is orthogonal to \(Q_k\). Deletion changes affine rank by at most one and deletion of one of two equal terminals leaves it unchanged. If \(b\) is a noncoloop then \(t_k-t_b\) pairs nontrivially with \(M_k\) and vanishes against every other coloop line. This gives independence. If all labels are coloops, any affine dependence would make some point a combination of the rest, so \(r=m-1\). Two different omission lines are distinct: using a third index \(b\), \(t_k-t_b\) distinguishes \(M_k\) from \(M_l\). Thus a context omitting two labels projects into a zero intersection. For a difference between repeated values one may always select its representatives outside \(k\). This proves the assertion for \(E_0\).
+\end{proof}
+
+\section{The penultimate layer}
+\begin{theorem}\label{P}
+With the stated observation hypotheses,
+\(\dim(H_{m-1}\ominus H_{m-2})\ge r\).
+\end{theorem}
+\begin{proof}
+Write \(K=H_{m-1}\ominus H_{m-2}\), \(d=\dim K\), and \(B_i=P_E A_i|_K\). With formal variables \(x_i\) put
+\[
+P=\prod_i x_i,\qquad
+q=\frac{1}{(m-1)!}P_K\Big(\sum_i x_iA_i\Big)^{m-1}u .
+\]
+Use polynomial identities over \(\mathbb C\), complexifying the real linear maps when necessary. For \(i\ne j\), the coefficient of \(x^b\), \(|b|=m-2\), in \(B_i\partial_j q\) is \(1/b!\) times the projection of the degree-\(m\) word on inventory \(b+e_i+e_j\), ending in \(i\) with \(j\) immediately before it. Indeed all degree-\((m-1)\) words are proper and their multinomial sum collapses, and \(P_E A_i H_{m-2}=0\). The corresponding swapped term has the same normalization. The difference vanishes for proper inventories; the sole full inventory contributes \(f_i-f_j\). Thus the polynomial one-forms
+\[
+\alpha=\sum_i(B_iq)\,dx_i,\qquad \beta=P\sum_i f_i\,dx_i/x_i
+\]
+have equal exterior derivatives. By homogeneous Euler contraction their difference is \(d\phi\), with \(\phi=\iota_{\sum x_i\partial_i}(\alpha-\beta)/m\).
+
+Suppose \(d<r\). On the complex torus take \(R=\ker Dq(x)\), \(l(v)=\sum v_i/x_i\), and \(F(v)=\sum f_iv_i/x_i\). Since \(d\alpha\) vanishes on pairs from \(R\), so does \(l\wedge F\). The restriction \(F|_{\ker l}\) has rank \(r\) because the differences \(f_i-f_j\) span \(E\). If \(l|_R\ne0\), then \(R\cap\ker l\subseteq\ker l\cap\ker F\), contradicting the dimensions \(m-d-1\) (a lower bound) and \(m-r-1\). Therefore \(dP\) vanishes on \(R\).
+
+Choose an irreducible reduced component \(X\) of a nonempty fiber of \(q\) in the torus. Its dimension is at least \(m-d\) by the dimension bound for \(d\) equations in the smooth torus \cite{stackspit}. On its smooth locus \(dP=0\), so \(P=c\ne0\) by characteristic zero. Since \(q\) is constant on \(X\), the restriction of \(\alpha\) is exact. Consequently \(\sum_i f_i\,d\log x_i\) has a rational primitive \(g\) on \(X\). Take a normal irreducible projective model of \(X\) by normalizing a projective closure. At a general smooth point of each prime divisor take a transverse local coordinate \(t\). Each \(x_i=t^{a_i}\) times a unit, so its logarithmic differential has at most a simple transverse pole. A component of \(g\) with a pole of order \(b>0\) would have a transverse derivative of order \(b+1\) with nonzero leading coefficient. Hence \(g\) has no divisorial poles. Normality makes it regular everywhere and projectivity makes it constant \cite{stacksnormal,stacksproper}. It follows that both \(\sum_i f_i\,d\log x_i\) and \(\sum_i d\log x_i\) vanish along \(X\). Their common tangent kernel in log coordinates has dimension \(m-r-1\). This contradicts \(\dim X\ge m-d\).
+\end{proof}
+
+\section{Minimum dimension for terminal data}
+We first prove a difference lower bound independently, since its distinct-terminal case is used in the proof for absolute data.
+
+\begin{proposition}\label{Dlb}
+If \(r>0\), then \(\dim\HH\ge2^m-2^L+r\).
+\end{proposition}
+\begin{proof}
+Use \(E_0\) from Lemma~\ref{O}. Projection onto \(E_0\) preserves differences between repeated values, so at most one repeated value projects to zero. When \(P_{E_0}t_i\ne0\), pairing \(A_i\) against \(P_{E_0}t_i\) distinguishes the facet \(I\nc\{i\}\) from every other inventory of degree at most \(m-1\): lower degrees are orthogonal to \(E\) and competing inventories remain proper. Appending the complementary word within that facet gives a test for each of its subsets. At degrees at most \(m-2\), use Lemma~\ref{W} when the complement of a subset contains two distinct terminal values. Otherwise the complement has at least two labels in one repeated class and the facet tests suffice unless it is the single exceptional repeated value. There are at most \(2^L-1-L\) such missed subsets. The number \(U'\) of tested directions through \(m-2\) is therefore at least \(2^m-m-2^L+L\). All tests vanish on repeats in their respective grades.
+
+Put \(q_0=\dim H_{m-2}-U'\), \(d=\dim K\), \(\alpha_i=P_K v_{I\nc\{i\}}\), and \(G_j=P_E A_j|_K\). The filtration cannot stabilize at \(m-2\) when \(E\ne0\), hence \(d\ge1\). We have \(G_i\alpha_i=f_i\). If all off-diagonal \(G_j\alpha_i\) vanish, applying each \(G_i\) to a linear relation gives independence of all \(\alpha_i\) with \(f_i\ne0\). There are at least \(m-L\) of these.
+
+Otherwise an inventory of degree \(m\) omitting \(i\) and repeating \(j\ne i\) has a nonzero \(E\)-projection. By proper reordering, for every \(s=2,\ldots,m-2\) it can have a repeated \(j\) in its degree-\(s\) prefix. That prefix cannot belong to \(H_{s-1}\), since applying the remaining suffix would place the final vector in \(H_{m-1}\). Each prefix has zero value on the grade tests, giving an extra independent direction. Thus \(q_0\ge m-3\). If \(r\ge2\), Theorem~\ref{P} gives \(d\ge2\) and \(q_0+d\ge m-1\). If \(r=1,L\ge2\), \(d\ge1\) suffices for \(q_0+d\ge m-L\). If \(r=L=1\), every omission leaves two different terminal values, so \(E\perp Q_i\) for all \(i\); this excludes the off-diagonal case. Adding \(r\) orthogonal directions from \(E\) proves the bound.
+\end{proof}
+
+\begin{theorem}[Absolute terminal Gram]\label{A}
+For every \(m\ge3\) and every positive semidefinite \(m\times m\) matrix \(T\) over \(\FF\) of positive terminal difference rank \(r\), the least reachable dimension under the stated observation promises realizing \(T\) is
+\[
+2^m-2^z+r.
+\]
+Here \(z\) is computed from \(T\) by the foot test in Section~2. Earlier numerical readings are free subject to the promises.
+\end{theorem}
+\begin{proof}[Lower bound]
+Use the notation of the previous proof; call \(i\) active if \(f_i\ne0\) and put \(a=m-z\). The union of the opposite faces of the active labels has \(2^m-2^z\) subsets, \(a\) of degree \(m-1\). For \(S\) in this union select active \(i\notin S\) and use the row \(\ip{\eta}{A_i\,\cdot}\), \(\eta\in E\), after appending \(I\nc(\{i\}\cup S)\). It kills lower grades and its value on \(v_S\) is \(\ip{\eta}{f_i}\). On a different column \(v_T\) of the same grade, the resulting word omits \(S\nc T\). Thus an off-diagonal entry can be nonzero only if \(S\nc T\) is a single coloop. All row tests used below are applied modulo the preceding grade.
+
+\emph{At most one coloop.} Use \(\eta=f_i\). With none the evaluation matrix is diagonal. With one, \(k\), order the rows and columns by membership of \(k\), since a nonzero off-diagonal requires \(k\in S\), \(k\notin T\). The resulting triangular matrix is invertible. Adding \(E\) proves the bound.
+
+\emph{Earlier grades with several coloops.} Work through degree \(m-2\). If the complement includes two distinct terminal values, use the corresponding exterior test of Lemma~\ref{W}. Every remaining target has complement of size at least two within a single active repeated class, so contains all coloops. Use opposite-face tests there. Against a different remaining column the omitted set includes a noncoloop, so these tests have diagonal remaining block. The exterior rows already vanish on all other columns. The grade matrices are block triangular and invertible, giving \(U=2^m-2^z-a\) directions through \(m-2\). For all but at most one active repeated class one may choose \(\eta=P_{E_0}f_i\ne0\), and then the row also kills every proper completed word, even with repeats. Call the possible other class exceptional. Put \(q_0=\dim H_{m-2}-U\). It remains to prove \(q_0+d\ge a\). If the \(G_j\alpha_i\) are zero off diagonal, the active columns alone are independent and suffice.
+
+\emph{Exactly two coloops.} This requires \(m\ge4\), since three points are either affinely independent or have at most one essential point. Noncoloop facet columns are killed by every map other than their own. The active noncoloop columns are independent. Each active coloop column is outside their span, since its own map kills those noncoloop columns but detects it. Thus \(d\ge a\) if at most one coloop is active and \(d\ge a-1\) otherwise. In the latter case designate the coloops \(k,l\) so that the exceptional active value, if present, has \(E\)-projection outside \(M_l\); this is possible since the two lines are distinct. For rows associated to this class choose a single \(\eta\perp M_l\) with nonzero value on that projection.
+
+If an off-diagonal word omitting \(l\) has nonzero projection, move its repeated pair \(jj\) first. Its square is outside \(H_1\), since otherwise the full word would give no \(E\)-projection. All degree-two exterior or \(E_0\) rows kill the square. Any remaining degree-two row has target \(\{k,l\}\) and appends only noncoloops, before its last operation \(i\), which also is a noncoloop. The completed word omits \(l\) and projects into \(M_l\), so that row kills the square as well. Invertibility modulo \(H_1\) gives \(q_0\ge1\). If there is no nonzero off-diagonal omitting \(l\), instead use \(\eta=f_i\) in all opposite-face rows. A competing column can only yield a nonzero projection if it omits exactly one coloop. A degree-\(m\) word missing precisely that label has one repeated letter, which may move to the end. Its projection is an off-diagonal \(G_j\alpha_i\) with \(i\) the omitted coloop. Thus missing \(l\) gives zero and off-diagonals require \(k\in S,\ k\notin T\). Triangularity gives the whole claimed count.
+
+\emph{At least three coloops and at least one noncoloop.} Suppose some proper word omitting one coloop and repeating \(j\) gives nonzero projection. Let \(n=m-c\) be the number of noncoloops. Put \(jj\) first and follow by distinct available noncoloops other than \(j\); prefixes of lengths \(2,\dots,n+1\) exist whether \(j\) is a coloop or not. Each prefix lies outside the preceding grade by the nonzero final projection. Its grade exterior tests vanish on repeats. Any other row appends only noncoloops because its squarefree target contains every coloop, so the completion still misses at least two coloops, and its projection is zero. This gives \(q_0\ge n\), all these degrees being at most \(m-2\). Since \(d\ge r\ge c\), we get \(q_0+d\ge m\).
+
+\emph{All labels are coloops.} The terminals are distinct, so \(L=1\). If \(z=1\), Proposition~\ref{Dlb} gives the result. For \(z=0\) and \(m\ge4\), all degree-two squarefree columns have exterior tests. A nonzero off-diagonal word has a repeated-square prefix outside \(H_1\) killed by those tests, giving \(q_0\ge1\). Then \(d\ge r=m-1\) suffices. With no such word the active facet columns suffice as before.
+
+For \(m=3,z=0\), exterior tests give four independent directions through degree one. Assume \(d\le2\). Put \(\beta_{ij}=P_K A_i A_j u=\beta_{ji}\). For each proper pair \(\{i,j\}\), its cyclic space is orthogonal to \(e_{ij}=t_i-t_j\) by the same skew-adjoint argument as in Lemma~\ref{O}. Thus \(G_i\beta_{ii}\) is perpendicular to two independent differences and is zero. If \(G_i\) has rank two it is injective, so \(\beta_{ii}=0\). The proper cubic equalities \(G_i\beta_{ij}=G_j\beta_{ii}\) force \(\beta_{ij}=0\) for both \(j\ne i\); the other two terminal projections would then both vanish, contrary to distinctness. Hence all \(G_i\) have rank at most one. A nonzero \(G_i\beta_{ij}=G_j\beta_{ii}\), \(i\ne j\), would put both images on the same line perpendicular to \(e_{ij}\). But then \(f_i-f_j=e_{ij}\) would belong to that line. Thus all projected proper repeated cubic words that can give off-diagonals are zero. The three nonzero diagonal outputs isolate three facet columns, contradicting \(d\le2\). This completes the bound, over either field.
+\end{proof}
+\begin{proof}[Attainment in Theorem~\ref{A}]
+Represent \(T\) by \(h+f_i\) with \(h\perp E\), and take an ancillary copy of \(E\). Remove from the sign cube the face fixing all active coordinates to \(+1\). The remaining set \(Y\) has \(2^m-2^z\) sites. Give it positive probability weights, use the core \(L^2(Y)\) and probe \(1\). Proper characters \(\chi_S(x)=\prod_{j\in S}x_j\) span the core: a vector orthogonal to them, multiplied by the weights and extended by zero, is a multiple of the full character, which cannot vanish at a removed site unless it is zero.
+
+For \(h\ne0\) take core multipliers \(\lambda_i x_i\) with positive \(\lambda_i\) and product \(\|h\|\). For \(h=0\) take \(1+x_i\); the full product vanishes on \(Y\), and the proper squarefree products span by triangular expansion. For active \(i\) take the uniform average over the complete slice \(x_i=-1\) with sign factor \(\chi_{I\nc\{i\}}\). This linear functional kills every proper character except the complementary facet character, on which it is one. Divide it by \(\prod_{j\ne i}\lambda_j\) in the scaled case. Add the coupling \(v\mapsto \ell_i(v) f_i\) from core to ancilla and its adjoint in the other direction. The ancillary diagonal is zero; inactive labels have no coupling. This is self-adjoint over \(\FF\).
+
+Every proper history remains classical because its input to an active letter lacks some exterior coordinate. Through degree \(m\), only full passes add a component in the ancilla, precisely \(f_i\) at the last label. The common core terminal has norm \(\|h\|\). Splitting a scalar word through \(2m-1\) into wings of lengths at most \(m\) leaves at most one full pass; the scalar product is then the classical inventory reading. At \(2m\) the squared norm of a nonzero terminal difference is a signed sum of four matched scalar readings, so there is a contrast. Proper words reach the whole core and differences reach \(E\). This verifies exact attainment and all the promises.
+\end{proof}
+
+\begin{corollary}[Prescribed differences]\label{D}
+Every positive semidefinite \((m-1)\times(m-1)\) difference Gram of rank \(r>0\) has exact minimum \(2^m-2^L+r\), where \(L\) is the largest coincidence multiplicity in its labeled configuration including the reference terminal.
+\end{corollary}
+\begin{proof}
+Among compatible absolute Grams the foot count is at most \(L\). Realize the differences in their \(r\)-dimensional linear span, then translate a largest coincidence class to zero so that its position is the foot. Theorem~\ref{A} gives the minimum. Proposition~\ref{Dlb} independently supplies the lower bound.
+\end{proof}
+
+\begin{corollary}[Positive-rank hierarchy]\label{H}
+For \(1\le r\le m-1\) the rank-only minimum is \(2^m-2^{m-r}+r\). Every optimizer has terminal partition \((m-r,1,\dots,1)\).
+\end{corollary}
+\begin{proof}
+At least \(r+1\) different values are needed for affine rank \(r\). Hence \(L\le m-r\); equality forces the stated partition and occurs for one repeated zero and \(r\) independent vectors. Apply Corollary~\ref{D}. Rank \(m\) is impossible for \(m\) terminals.
+\end{proof}
+
+\section{Coincident terminals}
+\begin{theorem}\label{Z}
+Under the same observations with genuine first scalar contrast at \(2m\), the rank-zero minimum is \(2^m-1\).
+\end{theorem}
+\begin{proof}
+All degree-\(m\) vectors now agree by inventory. A differing adjacent swap at total length \(2m\) must cross the middle, since every other adjacent swap acts inside one half. Put \(C=[A_i,A_j]\), \(F=I\nc\{i,j\}\), \(v=v_F\). A nonzero middle difference is a pairing \(\ip{p}{Cq}\) with both contexts of length \(m-1\). Each contains \(F\), by proper commutation and skew-adjointness, and so has just one extra letter. Also \(C\) kills \(H_{m-2}\) by degree-\(m\) vector agreement.
+
+For exterior monomial vectors \(p_0,q_0\) from \(F\), and real polynomials \(f,g\), the identity
+\[
+\ip{f(A_i)p_0}{g(A_j)q_0}=\ip{g(A_j)p_0}{f(A_i)q_0}
+\]
+holds. Move exterior powers past their endpoint on the proper cyclic spaces and transfer them across the pairing by self-adjointness. The result is an expectation of a one-pass product of Hermitian polynomials, one per label, with exterior powers combined. Such products are invariant by permutation: in any adjacent swap of two polynomial blocks the other labels occur in disjoint contexts. At least one other label is missing from a context (as \(m\ge3\)); the block commutator kills that context by proper commutation, with skew-adjointness used if it is the left context. Reversal gives reality, including over \(\mathbb C\).
+
+When both extra letters are exterior the identity makes the commutator pairing zero. When exactly one extra letter is a swap label, consider \(p=A_iv\) and exterior \(q\). Then
+\[
+\ip{A_iv}{Cq}
+=\ip{A_i^2v}{A_jq}-\ip{A_jA_iv}{A_iq}=0.
+\]
+Indeed the common terminal vector \(t\) satisfies \(A_jA_iv=A_iA_jv\); moving \(A_i\) across and using the exterior identity proves cancellation. Interchanging labels or taking adjoints covers the other orders. If both contexts equal \(A_iv\), the two terms are conjugates, with \(\ip{A_i^2v}{A_jA_iv}=\ip{A_i^3v}{A_jv}\) real by the block argument. The analogous \(j\) diagonal vanishes too. The mixed value is
+\[
+\ip{A_iv}{C A_jv}=\ip{A_i^2v}{A_j^2v}-\|t\|^2
+=M-\|t\|^2 ,
+\]
+where \(M\) is the common reading of one block of squared operators per label. This follows by transferring and combining the exterior powers as above. The genuine contrast makes this constant nonzero, therefore nonzero for every pair.
+
+Now \(\ip{A_iv}{C\,\cdot}\) detects just the facet \(F\cup\{j\}\) through degree \(m-1\). Appending the other letters in the facet before testing isolates each of its subsets in its grade, since only the facet inventory can complete successfully. Varying \(i\) supplies all proper squarefree directions.
+
+For attainment use an orthonormal basis \(e_S\) of proper subsets starting at \(e_\varnothing\). Each \(A_i\) toggles coordinate \(i\) between proper endpoints and sends \(e_{I\nc\{i\}}\) to zero. This is a matching adjacency and is self-adjoint. Proper words toggle as on the full cube. Through degree \(m\) only a full pass differs, by vanishing instead of reaching the full vertex. Scalar splits through \(2m-1\) cannot pair that full vertex with itself, so give the ordinary parity reading. At \(2m\) a full pass followed by its reversal gives zero, whereas grouping equal pairs gives one. All proper states are reached.
+\end{proof}
+
+\section{A finite four-label witness}
+\begin{theorem}\label{F}
+For \(m=4\), assume same-inventory scalar equality through degree seven and on proper degree-eight words only. If the Gram of \(t_i-t_4\), \(i=1,2,3\), is positive definite, at least seventeen directions are reachable. The minimum is attained.
+\end{theorem}
+\begin{proof}
+The four-term norm argument gives proper word-vector equality through degree four, sufficient for Lemma~\ref{W}'s terminal orthogonality and exterior tests through grade two. Since all terminals are distinct, the empty word, four singletons and six squarefree pairs give \(\dim H_2\ge11\). Put \(K=H_3\ominus H_2\). If \(K=0\) all terminal projections vanish. If it is a line, write \(\alpha_i=c_i v\), \(G_jv=g_j\) for a spanning \(v\). Two projected terminals \(c_i g_i,c_j g_j\) are independent. Choose \(k\) different from \(i,j\). Appending \(j\) to the facet omitting \(i\), then moving \(k\) to the end in this proper inventory, forces \(c_i g_j\) to lie on the line of \(g_k\); the reversed roles force \(c_j g_i\) onto the same line. Both are nonzero, a contradiction. Thus \(\dim K\ge2\).
+
+A realization of dimension at most sixteen would therefore have \(\dim H_2=11\), \(\dim H_1=5\), and \(\dim K=2\), since \(E\) contributes three orthogonal directions. The six independent degree-two tests form a dual basis modulo \(H_1\) and kill every square. Hence \(A_j^2u\in H_1\). Appending \(j\ne i\) to the facet omitting \(i\) gives a proper repeated word; move its square to the beginning. Completing a vector from \(H_1\) puts the result in \(H_3\). It follows that \(G_j\alpha_i=0\) for \(j\ne i\). At least three diagonal outputs are nonzero by affine rank three. They isolate three independent facet columns in \(K\), impossible. Only proper vector permutations of depth at most four were used. Theorem~\ref{A}'s construction with \(f_1,f_2,f_3\) orthonormal, \(f_4=0\), and \(\|h\|=1\) reaches seventeen.
+\end{proof}
+
+\section{Examples and scope}
+For four labels at rank three the construction deletes the two vertices with first three signs all positive and adds three orthogonal ancillary vectors. For five labels and rank four the cost is \(32-2+4=34\). For five labels with a unit common perpendicular component, take the one-dimensional residual lists \((0,0,0,1,1)\) and \((1,1,1,2,2)\). Their differences are identical, yet \(z\) is three and zero respectively, so the absolute costs are \(25\) and \(32\). Their difference-only cost is \(25\). With six labels, take the residuals \((0,0,e_1,e_1,e_2,e_2)\) and a unit perpendicular component. Both the absolute and relative minima are \(64-4+2=62\). These computations use the lower bounds together with explicit attainment. They impose no global spectral or positivity constraints on operators. In particular the absolute theorem prescribes one Gram, leaving the earlier numerical readings free. Sequential measurement probabilities and real-part-only Hermitian readings are outside the model. The necessary partition at the rank-only optimum does not classify all operators attaining a given absolute Gram.
+
+\section*{Formal verification and reproducibility}
+All nine numbered results are formalized in Lean~4.19.0 with a pinned Mathlib revision. The development covers both fields, retains full complex scalar readings, and verifies the lower bounds and attaining models. The Lean proof of Theorem~\ref{P} uses the generic rational Jacobian kernel, with norm descent and a degree argument for exact logarithmic rigidity. The proof here uses the geometric fiber argument.
+
+The accompanying Lean project includes build and axiom-audit instructions and the index \path{mathematics/LEAN_CORRESPONDENCE.md}. Separate exact-arithmetic scripts reproduce the finite examples with recorded expected outputs.
+
+\paragraph{Acknowledgment.} AI systems assisted in mathematical discovery, proof development, formalization, manuscript preparation, and computational verification. The mathematical results underwent independent adversarial review by AI systems.
+
+\begingroup
+\let\standardbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\standardbibliography{#1}\setlength{\itemsep}{2pt}}
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+\end{document}

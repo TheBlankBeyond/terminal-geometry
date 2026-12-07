@@ -1,0 +1,127 @@
+name = "genesis"
+version = "0.1.0"
+defaultTargets = ["FiniteGrade", "TriangularCertificates", "Words", "Grades", "FinitePenultimate", "FourLabel", "Omission", "OmissionProjection", "FullPasses", "AttainmentCarrier", "AttainmentWords", "AttainmentTerminal", "ZeroRankBlocks", "ZeroRankMiddle", "ZeroRankLower", "ZeroRankAttainment", "ZeroRankMinimum", "ExactLogRigidity", "RationalTangent", "PenultimateRationalRank", "PolynomialWords", "PenultimateCoordinates", "OperatorCurvature", "PenultimateLayer", "DifferenceEarlyGrades", "DifferenceTests", "DifferenceLowerBound", "AbsoluteAttainment", "RankHierarchy", "TerminalGram", "AbsoluteUpper", "AbsoluteRows", "AbsoluteEarlyGrades", "AbsoluteSeveralColoops", "AbsoluteThreeLabels", "AbsoluteTwoColoops", "AbsoluteLowerBound", "AbsoluteGramMinimum", "PrescribedDifferences"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "FiniteGrade"
+
+[[lean_lib]]
+name = "TriangularCertificates"
+
+
+[[lean_lib]]
+name = "Words"
+
+[[lean_lib]]
+name = "Grades"
+
+[[lean_lib]]
+name = "FinitePenultimate"
+
+[[lean_lib]]
+name = "FourLabel"
+
+[[lean_lib]]
+name = "Omission"
+
+[[lean_lib]]
+name = "OmissionProjection"
+
+[[lean_lib]]
+name = "FullPasses"
+
+[[lean_lib]]
+name = "AttainmentCarrier"
+
+[[lean_lib]]
+name = "AttainmentWords"
+
+[[lean_lib]]
+name = "AttainmentTerminal"
+
+[[lean_lib]]
+name = "ZeroRankBlocks"
+
+[[lean_lib]]
+name = "ZeroRankMiddle"
+
+[[lean_lib]]
+name = "ZeroRankLower"
+
+[[lean_lib]]
+name = "ZeroRankAttainment"
+
+[[lean_lib]]
+name = "ZeroRankMinimum"
+
+[[lean_lib]]
+name = "ExactLogRigidity"
+
+[[lean_lib]]
+name = "RationalTangent"
+
+[[lean_lib]]
+name = "PenultimateRationalRank"
+
+[[lean_lib]]
+name = "PolynomialWords"
+
+[[lean_lib]]
+name = "PenultimateCoordinates"
+
+[[lean_lib]]
+name = "OperatorCurvature"
+
+[[lean_lib]]
+name = "PenultimateLayer"
+
+[[lean_lib]]
+name = "DifferenceEarlyGrades"
+
+[[lean_lib]]
+name = "DifferenceTests"
+
+[[lean_lib]]
+name = "DifferenceLowerBound"
+
+[[lean_lib]]
+name = "AbsoluteAttainment"
+
+[[lean_lib]]
+name = "RankHierarchy"
+
+[[lean_lib]]
+name = "TerminalGram"
+
+[[lean_lib]]
+name = "AbsoluteUpper"
+
+[[lean_lib]]
+name = "AbsoluteRows"
+
+[[lean_lib]]
+name = "AbsoluteEarlyGrades"
+
+[[lean_lib]]
+name = "AbsoluteSeveralColoops"
+
+[[lean_lib]]
+name = "AbsoluteThreeLabels"
+
+[[lean_lib]]
+name = "AbsoluteTwoColoops"
+
+[[lean_lib]]
+name = "AbsoluteLowerBound"
+
+[[lean_lib]]
+name = "AbsoluteGramMinimum"
+
+[[lean_lib]]
+name = "PrescribedDifferences"

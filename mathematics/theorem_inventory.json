@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "manuscript": "../manuscript/manuscript.tex",
+  "main_hypotheses": "m≥3 finite-dimensional self-adjoint generators with unit probe; inventory invariance on every proper alphabet at all lengths, all same-inventory equalities through 2m−1, plus genuine contrast at 2m. Field-specific ranks and full amplitudes.",
+  "results": [
+    {
+      "id": "W",
+      "number": "2.1",
+      "kind": "lemma",
+      "title": "Word-vector equality and exterior separation",
+      "statement": "In the main observation model matched proper words give identical vectors, each proper probe-cyclic sector commutes, E is orthogonal to H(m−1), and any S contained in the complement of i,j with distinct terminals admits a dual separating its degree-|S| inventory from all others and all lower degrees.",
+      "hypotheses": "main; finite excerpts need only vector swaps through degree four and scalar terminal pairings through degree seven",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [],
+      "lean": "Genesis.WordSystem.wordAndGradeTests",
+      "status": "VERIFIED",
+      "difficulty": "medium",
+      "mathlib": "List reverse and product; adjoints; submodule spans; filtration quotient",
+      "alternative": "Construct rows as compositions of append maps.",
+      "external": null,
+      "existing": [
+        "Genesis.isolatedColumnsIndependent (abstract pattern only)"
+      ],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "O",
+      "number": "2.2",
+      "kind": "lemma",
+      "title": "Omission annihilators",
+      "statement": "P_E Q_k lies in M_k=E∩E_{−k}^⊥; affine coloops give singleton values and one-dimensional M_k. Their lines are independent if a noncoloop exists; if all labels are coloops the terminals are affinely independent. Words missing two labels and projections to the repeated-difference span obey the annihilations proved in the lemma.",
+      "hypotheses": "main",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W"
+      ],
+      "lean": "Genesis.WordSystem.omissionAndRepeatedValues",
+      "status": "VERIFIED",
+      "difficulty": "medium",
+      "mathlib": "orthogonal projections; finite affine rank; linear independence",
+      "alternative": "Work with based differences and annihilating linear tests.",
+      "external": null,
+      "existing": [],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "P",
+      "number": "3.1",
+      "kind": "theorem",
+      "title": "Penultimate layer",
+      "statement": "dim_F(H(m−1)⊖H(m−2)) ≥ dim_F span(t_i−t_j).",
+      "hypotheses": "main",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W"
+      ],
+      "lean": "Genesis.WordSystem.penultimateLayer",
+      "status": "VERIFIED",
+      "difficulty": "very high",
+      "mathlib": "MvPolynomial derivatives; Euler identity; characteristic-zero complexification; dimension of fibers; logarithmic derivatives on normal projective models",
+      "alternative": "Separate function-field exact-log lemma; Rosenlicht Proposition 4 alternative; prove equivalence before replacing pole-order argument.",
+      "external": "Height bound, normality/divisorial intersection, proper constancy; or exact-log theorem.",
+      "existing": [],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "DL",
+      "number": "4.1",
+      "kind": "proposition",
+      "title": "Independent difference lower bound",
+      "statement": "For r>0 and largest terminal coincidence class L, dim_F H ≥ 2^m−2^L+r.",
+      "hypotheses": "main, positive difference rank",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W",
+        "O",
+        "P"
+      ],
+      "lean": "Genesis.WordSystem.differenceLowerBound",
+      "status": "VERIFIED",
+      "difficulty": "high",
+      "mathlib": "finite sets; filtered finrank; triangular tests",
+      "alternative": "Use predecessor independent d≥2 facet argument to bypass P for this proposition.",
+      "external": null,
+      "existing": [],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "A",
+      "number": "4.2",
+      "kind": "theorem",
+      "title": "Absolute terminal Gram",
+      "statement": "For each PSD m×m Gram T over the operator field with difference rank r>0, the minimum dimension for T in the main class is 2^m−2^z+r; z counts indices satisfying T_ij=T_ii for all j.",
+      "hypotheses": "main, specified absolute T and free numerical earlier readings",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W",
+        "O",
+        "P",
+        "DL"
+      ],
+      "lean": "Genesis.prescribedAbsoluteGram",
+      "status": "VERIFIED",
+      "difficulty": "very high",
+      "mathlib": "affine orthogonal projection; graded row tests; rank arithmetic; weighted finite Hilbert spaces; Walsh characters; adjoint block operators",
+      "alternative": "Split proof into lower-bound branches and constructor with zero/nonzero perpendicular component.",
+      "external": null,
+      "existing": [
+        "Genesis.WordSystem.absoluteGramLowerBound",
+        "Genesis.absoluteGramAttainment",
+        "Genesis.AbsoluteAttainment.CubeData.reachableDimension_eq"
+      ],
+      "computational_evidence": "Exact operator/Gram fixtures and dimension replays."
+    },
+    {
+      "id": "D",
+      "number": "4.3",
+      "kind": "corollary",
+      "title": "Prescribed differences",
+      "statement": "Each PSD (m−1)×(m−1) based difference Gram of rank r>0 has minimum reachable dimension 2^m−2^L+r.",
+      "hypotheses": "main, specified difference Gram",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "A",
+        "DL"
+      ],
+      "lean": "Genesis.prescribedDifferences",
+      "status": "VERIFIED",
+      "difficulty": "low after A",
+      "mathlib": "Gram realization; translate configuration; finite cardinalities",
+      "alternative": "Use DL and the particular attaining constructor independently of the full inverse.",
+      "external": null,
+      "existing": [
+        "Genesis.WordSystem.prescribedDifferences_lowerBound",
+        "Genesis.prescribedDifferences_attainment",
+        "Genesis.rank_relativeGram"
+      ],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "H",
+      "number": "4.4",
+      "kind": "corollary",
+      "title": "Positive-rank hierarchy",
+      "statement": "For every 1≤r≤m−1, D(m,r)=2^m−2^(m−r)+r; every optimizer has partition (m−r,1,…,1).",
+      "hypotheses": "main, prescribed positive rank only",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "D"
+      ],
+      "lean": "Genesis.positiveRankHierarchy",
+      "status": "VERIFIED",
+      "difficulty": "low after D",
+      "mathlib": "finite affine spans; simplex coordinates",
+      "alternative": "Construct the repeated-zero canonical configuration.",
+      "external": null,
+      "existing": [
+        "Genesis.WordSystem.rankHierarchyLowerBound",
+        "Genesis.WordSystem.rankHierarchy_optimizer_partition",
+        "Genesis.AbsoluteAttainment.rankHierarchyAttainment"
+      ],
+      "computational_evidence": "No computational certificate necessary."
+    },
+    {
+      "id": "Z",
+      "number": "5.1",
+      "kind": "theorem",
+      "title": "Coincident terminals",
+      "statement": "If first scalar contrast is at 2m and all full-pass terminals coincide, the sharp minimum reachable dimension is 2^m−1.",
+      "hypotheses": "main, rank zero and genuine contrast",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W"
+      ],
+      "lean": "Genesis.WordSystem.coincidentTerminalMinimum",
+      "status": "VERIFIED",
+      "difficulty": "high",
+      "mathlib": "adjoints and conjugate symmetry; telescoping adjacent swaps; cube matching operators",
+      "alternative": "Use direct middle-swap classification, with the realness of paired readings proved by block reversal.",
+      "external": null,
+      "existing": [],
+      "computational_evidence": "Exact rank-zero and scalar-action fixtures."
+    },
+    {
+      "id": "F",
+      "number": "6.1",
+      "kind": "theorem",
+      "title": "Finite seventeen-dimensional witness",
+      "statement": "For four labels, same-inventory scalar equalities through seven and on proper words at eight plus a positive definite three-column terminal difference Gram imply at least seventeen reachable dimensions; the bound is attained.",
+      "hypotheses": "finite comparison model; unit probe; no assumptions beyond degree eight",
+      "field": "R or C, full scalar amplitudes over the field",
+      "dependencies": [
+        "W",
+        "A"
+      ],
+      "lean": "Genesis.FiniteAttainment.finiteFourLabelWitness",
+      "status": "VERIFIED",
+      "difficulty": "high",
+      "mathlib": "Fin 4 inventories; quotient finrank; actual LinearMap and triangular certificates",
+      "alternative": "Formalize the lower bound independently of A; instantiate its explicit cube-face construction separately.",
+      "external": null,
+      "existing": [
+        "Genesis.isolatedColumnsIndependent",
+        "Genesis.exactGradeEliminatesRepeat",
+        "Genesis.sixteenForcesTight",
+        "Genesis.seventeenFromThreeTopDirections"
+      ],
+      "computational_evidence": "Exact 17-state degree-eight control."
+    }
+  ]
+}

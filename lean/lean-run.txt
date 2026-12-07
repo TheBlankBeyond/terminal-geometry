@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Genesis.isolatedColumnsIndependent' depends on axioms: [propext]
+'Genesis.exactGradeEliminatesRepeat' does not depend on any axioms
+'Genesis.sixteenForcesTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Genesis.seventeenFromThreeTopDirections' depends on axioms: [propext, Quot.sound]
+'Genesis.positiveRankExpense' depends on axioms: [propext, Quot.sound]
+'Genesis.twoColoopExpense' depends on axioms: [propext, Quot.sound]

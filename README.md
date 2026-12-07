@@ -13,6 +13,8 @@ For a positive semidefinite absolute terminal Gram with positive terminal differ
 
 All nine numbered results are formalized in Lean over the real and complex fields. The formalization includes a rational-function proof of the penultimate-layer theorem. An independent rebuild audited 9 baseline and 136 new declarations using only `propext`, `Classical.choice`, and `Quot.sound`. The exact fixture programs verify concrete examples, including attainment in the supplied constructions. The mathematical proofs establish the general lower bounds and optimality.
 
+Version 1.0.0 is archived at [Zenodo](https://doi.org/10.5281/zenodo.24915162). Use the [GitHub prerelease](https://github.com/TheBlankBeyond/terminal-geometry/releases/tag/v1.0.0) for the sealed reproduction archive and checksums. This branch carries updated citation metadata. The tag and sealed files remain the release snapshot.
+
 ## Build and verify
 
 Use Bash, Git, Python 3 and Elan. The project pins Lean 4.19.0 and Mathlib revision `c44e0c8ee63ca166450922a373c7409c5d26b00b`. The Lake lock also pins transitive packages.

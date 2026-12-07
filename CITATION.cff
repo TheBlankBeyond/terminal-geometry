@@ -13,7 +13,8 @@ preferred-citation:
     - name: "The Blank Beyond"
   year: 2026
   version: "1.0.0"
-  url: "https://github.com/TheBlankBeyond/terminal-geometry/releases/tag/v1.0.0"
+  doi: "10.5281/zenodo.24915162"
+  url: "https://zenodo.org/records/24915162"
 keywords:
   - self-adjoint operators
   - realization theory
